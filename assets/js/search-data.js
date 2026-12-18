@@ -15,6 +15,9 @@ ninja.data = [{
           section: "News",},{id: "news-accepted-to-ro-man-2026-lbr",
           title: 'Accepted to RO-MAN 2026 LBR!',
           description: "",
+          section: "News",},{id: "news-accepted-to-chi-2027-full-paper-see-you-in-pittsburgh",
+          title: 'Accepted to CHI 2027 full paper! See you in Pittsburgh!',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
